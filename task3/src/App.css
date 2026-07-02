@@ -1,0 +1,12 @@
+.app__container {
+  text-align: center;
+}
+
+.app_header {
+  display: flex;
+  gap: 5vw;
+  justify-content: start;
+  align-items: center;
+  width: 100vw;
+  height: 5vh;
+}
