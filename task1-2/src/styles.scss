@@ -1,0 +1,17 @@
+$bg-color: rgb(75, 43, 43);
+$text-color: white;
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: $bg-color;
+  font-size: 108px;
+  color: $text-color;
+}
